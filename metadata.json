@@ -1,0 +1,5 @@
+{
+  "name": "LuminaBlog AI",
+  "description": "A sophisticated blog generation tool that transforms topics into professional, illustrated articles using the Gemini API.",
+  "requestFramePermissions": []
+}
